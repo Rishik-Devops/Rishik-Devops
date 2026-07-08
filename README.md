@@ -14,7 +14,8 @@ I'm an AWS & DevOps Engineer with 4 years of IT experience, passionate about aut
 - ☸️ Kubernetes & Amazon EKS
 - 🔄 CI/CD using Jenkins & GitHub Actions
 - 📦 GitOps with ArgoCD
-- 🐧 Linux | Bash | Python
+- 🐧 Linux
+- 🐍 Python Scripting
 - 🌱 Currently improving my Python and Kubernetes skills
 
 ---
